@@ -13,11 +13,12 @@
 using namespace std;
 
 bruteForceBP::bruteForceBP() {
-    cout<<"hello from bruteForceBinPacker constructor!" <<endl;
+   
 }
 
 bool bruteForceBP::perm1(vector<double>& s, int numElements) {
 
+    
     int i=numElements-2;
 
     while(i>=0&&s[i]>s[i+1]){
@@ -83,8 +84,10 @@ bruteForceBP::bruteForceBP(vector<double> s, int numElements, double binCapacity
          
         }
     }
-    cout << "the minimum number of bins needed is: " << minBins << endl;
+    
+    cout << "Optimal Number of Bins " << minBins << endl;
     cout<<"items in bins: "<<endl;
+
     calculateBinCost(optimalS, binCapacity);
     for(int i=0; i<binsOfOptimal.size(); i++){
         cout<<"bin" <<i+1<<": ";
@@ -105,7 +108,7 @@ double bruteForceBP::calculateBinCost(vector<double> &s, double binCapacity) {
     double currentCapacity = binCapacity;
     binsOfOptimal.push_back(vector<double>());
     for(int i = 0; i < s.size(); i++) {
-
+        
         if(s[i] > binCapacity) {
             // Item too large for any bin
             return s.size();
@@ -129,7 +132,3 @@ double bruteForceBP::calculateBinCost(vector<double> &s, double binCapacity) {
 }
 
 
-void bruteForceBP::vectorTester(){
- cout<<"HI"<<endl;
-
-}

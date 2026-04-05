@@ -1,0 +1,29 @@
+This is the read me file for DSA 2 PROJECT 4
+
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+Project Descriptions: 
+This is a bin packing program that utilizes multiple files to sort a list of 12 items into "bins", different algorithms operate
+by different rules and produce varrying results due to this.
+1- Brute Force : Creates every permutaion of items then packs and find smallest number of bins needed
+2- Next Fit Online: Iterate through items and if item doesnt fit in current bin create new bin
+3- First Fit Online: Iterate through items and if item doesnt fit in current bin iterate through bins until first one that first
+4- Best Fit Online: Iterate through items find which bin will have least capacity left with it added, then add to that bin
+5- First Fit Decreasing Offline: Sort items biggest to smallest then apply first fit
+6- Best Fit Decreasing: Sort items biggest to smallest then apply best fit
+
+-------------------------------------------------------------------------------------------------------------------------------------
+
+Instructions:
+1: Add folder into linux environment with all files included
+2: Open terminal of linux environmnet and navigate to directory where files are stored
+3: Type into terminal make main
+4: Type into terminal ./main to run program
+5: Wait for completion and results 
+
+
+                                            *WARNING*
+ This program takes a very long time to run with the 12 items it has to permute through
+ Much longer than the previous project for some reason, For my device it took over 20 minutes to get 
+ results from BruteForce, once through brute force algorithm it runs quick and finishes

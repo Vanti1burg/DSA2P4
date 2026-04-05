@@ -18,7 +18,7 @@ class bruteForceBP {
         bruteForceBP();
         bruteForceBP(vector<double> s, int numElements, double binCapacity);
         int getMinBins();
-        void vectorTester();
+       // void vectorTester();
     private:
     bool perm1(vector<double>& s, int numElements);
     double calculateBinCost(vector<double>& s, double binCapacity);
